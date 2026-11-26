@@ -658,6 +658,26 @@ window.MLEAGUE_HISTORY = [
         "L001_S025_0042_02B"
       ]
     }
+  },
+  {
+    "date": "2026-11-26",
+    "observedAt": "2026-11-26T18:57:34.410Z",
+    "ten_pt": 405.7,
+    "ten_bk": 841.4,
+    "aji_pt": -203.7,
+    "aji_bk": -986.8,
+    "sat_pt": 173.7,
+    "sat_bk": 145.4,
+    "dateKind": "result",
+    "recovery": {
+      "source": "https://m-league.jp/games/",
+      "matchIds": [
+        "L001_S025_0043_01A",
+        "L001_S025_0043_01B",
+        "L001_S025_0043_02A",
+        "L001_S025_0043_02B"
+      ]
+    }
   }
 ];
-window.MLEAGUE_HISTORY_UPDATED = "2026-11-24";
+window.MLEAGUE_HISTORY_UPDATED = "2026-11-26";
