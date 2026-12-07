@@ -18,19 +18,19 @@ window.MLEAGUE_PLAYERS = [
     "final_avg": null,
     "avgApproximate": false,
     "rank": 1,
-    "score_delta": -18.7,
+    "score_delta": 0,
     "rank_delta": 0
   },
   {
     "id": "raiden-4",
     "name": "本田朋広",
     "teamId": "raiden",
-    "score": 454.5,
-    "games": 21,
+    "score": 473.7,
+    "games": 22,
     "avg": 1.95,
-    "regular_score": 454.5,
-    "regular_games": 21,
-    "regular_avg": 1.9523809523809523,
+    "regular_score": 473.7,
+    "regular_games": 22,
+    "regular_avg": 1.9545454545454546,
     "semi_score": 0,
     "semi_games": 0,
     "semi_avg": null,
@@ -39,19 +39,19 @@ window.MLEAGUE_PLAYERS = [
     "final_avg": null,
     "avgApproximate": false,
     "rank": 2,
-    "score_delta": 0,
+    "score_delta": 19.2,
     "rank_delta": 0
   },
   {
     "id": "jets-4",
     "name": "HIRO柴田",
     "teamId": "jets",
-    "score": 351.2,
-    "games": 23,
-    "avg": 2.09,
-    "regular_score": 351.2,
-    "regular_games": 23,
-    "regular_avg": 2.0869565217391304,
+    "score": 421.4,
+    "games": 24,
+    "avg": 2.04,
+    "regular_score": 421.4,
+    "regular_games": 24,
+    "regular_avg": 2.0416666666666665,
     "semi_score": 0,
     "semi_games": 0,
     "semi_avg": null,
@@ -60,7 +60,7 @@ window.MLEAGUE_PLAYERS = [
     "final_avg": null,
     "avgApproximate": false,
     "rank": 3,
-    "score_delta": 0,
+    "score_delta": 70.2,
     "rank_delta": 0
   },
   {
@@ -102,19 +102,19 @@ window.MLEAGUE_PLAYERS = [
     "final_avg": null,
     "avgApproximate": false,
     "rank": 5,
-    "score_delta": 97.9,
-    "rank_delta": 3
+    "score_delta": 0,
+    "rank_delta": 0
   },
   {
     "id": "phoenix-2",
     "name": "醍醐大",
     "teamId": "phoenix",
-    "score": 298.5,
-    "games": 20,
-    "avg": 2.1,
-    "regular_score": 298.5,
-    "regular_games": 20,
-    "regular_avg": 2.1,
+    "score": 275,
+    "games": 21,
+    "avg": 2.14,
+    "regular_score": 275,
+    "regular_games": 21,
+    "regular_avg": 2.142857142857143,
     "semi_score": 0,
     "semi_games": 0,
     "semi_avg": null,
@@ -123,19 +123,19 @@ window.MLEAGUE_PLAYERS = [
     "final_avg": null,
     "avgApproximate": false,
     "rank": 6,
-    "score_delta": 0,
-    "rank_delta": -1
+    "score_delta": -23.5,
+    "rank_delta": 0
   },
   {
     "id": "sakura-4",
     "name": "尻無濱航",
     "teamId": "sakura",
-    "score": 297.3,
-    "games": 19,
-    "avg": 2.21,
-    "regular_score": 297.3,
-    "regular_games": 19,
-    "regular_avg": 2.210526315789474,
+    "score": 273.7,
+    "games": 20,
+    "avg": 2.25,
+    "regular_score": 273.7,
+    "regular_games": 20,
+    "regular_avg": 2.25,
     "semi_score": 0,
     "semi_games": 0,
     "semi_avg": null,
@@ -144,8 +144,8 @@ window.MLEAGUE_PLAYERS = [
     "final_avg": null,
     "avgApproximate": false,
     "rank": 7,
-    "score_delta": 0,
-    "rank_delta": -1
+    "score_delta": -23.6,
+    "rank_delta": 0
   },
   {
     "id": "sakura-1",
@@ -165,8 +165,8 @@ window.MLEAGUE_PLAYERS = [
     "final_avg": null,
     "avgApproximate": false,
     "rank": 8,
-    "score_delta": -61.8,
-    "rank_delta": -1
+    "score_delta": 0,
+    "rank_delta": 0
   },
   {
     "id": "phoenix-4",
@@ -207,7 +207,7 @@ window.MLEAGUE_PLAYERS = [
     "final_avg": null,
     "avgApproximate": false,
     "rank": 10,
-    "score_delta": 13,
+    "score_delta": 0,
     "rank_delta": 0
   },
   {
@@ -228,8 +228,29 @@ window.MLEAGUE_PLAYERS = [
     "final_avg": null,
     "avgApproximate": false,
     "rank": 11,
-    "score_delta": 74,
-    "rank_delta": 2
+    "score_delta": 0,
+    "rank_delta": 0
+  },
+  {
+    "id": "beast-1",
+    "name": "鈴木大介",
+    "teamId": "beast",
+    "score": 107.3,
+    "games": 19,
+    "avg": 2.42,
+    "regular_score": 107.3,
+    "regular_games": 19,
+    "regular_avg": 2.4210526315789473,
+    "semi_score": 0,
+    "semi_games": 0,
+    "semi_avg": null,
+    "final_score": 0,
+    "final_games": 0,
+    "final_avg": null,
+    "avgApproximate": false,
+    "rank": 12,
+    "score_delta": 65.2,
+    "rank_delta": 3
   },
   {
     "id": "beast-4",
@@ -248,9 +269,9 @@ window.MLEAGUE_PLAYERS = [
     "final_games": 0,
     "final_avg": null,
     "avgApproximate": false,
-    "rank": 12,
+    "rank": 13,
     "score_delta": 0,
-    "rank_delta": 0
+    "rank_delta": -1
   },
   {
     "id": "drivens-2",
@@ -269,9 +290,9 @@ window.MLEAGUE_PLAYERS = [
     "final_games": 0,
     "final_avg": null,
     "avgApproximate": false,
-    "rank": 13,
+    "rank": 14,
     "score_delta": 0,
-    "rank_delta": 2
+    "rank_delta": -1
   },
   {
     "id": "drivens-3",
@@ -290,30 +311,9 @@ window.MLEAGUE_PLAYERS = [
     "final_games": 0,
     "final_avg": null,
     "avgApproximate": false,
-    "rank": 14,
-    "score_delta": 0,
-    "rank_delta": 2
-  },
-  {
-    "id": "beast-1",
-    "name": "鈴木大介",
-    "teamId": "beast",
-    "score": 42.1,
-    "games": 18,
-    "avg": 2.5,
-    "regular_score": 42.1,
-    "regular_games": 18,
-    "regular_avg": 2.5,
-    "semi_score": 0,
-    "semi_games": 0,
-    "semi_avg": null,
-    "final_score": 0,
-    "final_games": 0,
-    "final_avg": null,
-    "avgApproximate": false,
     "rank": 15,
     "score_delta": 0,
-    "rank_delta": 2
+    "rank_delta": -1
   },
   {
     "id": "konami-1",
@@ -333,8 +333,8 @@ window.MLEAGUE_PLAYERS = [
     "final_avg": null,
     "avgApproximate": false,
     "rank": 16,
-    "score_delta": -10.2,
-    "rank_delta": -2
+    "score_delta": 0,
+    "rank_delta": 0
   },
   {
     "id": "konami-2",
@@ -355,7 +355,7 @@ window.MLEAGUE_PLAYERS = [
     "avgApproximate": false,
     "rank": 17,
     "score_delta": 0,
-    "rank_delta": 1
+    "rank_delta": 0
   },
   {
     "id": "phoenix-1",
@@ -376,7 +376,7 @@ window.MLEAGUE_PLAYERS = [
     "avgApproximate": false,
     "rank": 18,
     "score_delta": 0,
-    "rank_delta": 1
+    "rank_delta": 0
   },
   {
     "id": "konami-3",
@@ -396,8 +396,8 @@ window.MLEAGUE_PLAYERS = [
     "final_avg": null,
     "avgApproximate": false,
     "rank": 19,
-    "score_delta": 18.1,
-    "rank_delta": 3
+    "score_delta": 0,
+    "rank_delta": 0
   },
   {
     "id": "jets-3",
@@ -418,7 +418,7 @@ window.MLEAGUE_PLAYERS = [
     "avgApproximate": false,
     "rank": 20,
     "score_delta": 0,
-    "rank_delta": 3
+    "rank_delta": 0
   },
   {
     "id": "abemas-3",
@@ -438,19 +438,19 @@ window.MLEAGUE_PLAYERS = [
     "final_avg": null,
     "avgApproximate": false,
     "rank": 21,
-    "score_delta": -100.7,
-    "rank_delta": -10
+    "score_delta": 0,
+    "rank_delta": 0
   },
   {
-    "id": "drivens-1",
-    "name": "園田賢",
-    "teamId": "drivens",
-    "score": -39.5,
-    "games": 20,
-    "avg": 2.7,
-    "regular_score": -39.5,
-    "regular_games": 20,
-    "regular_avg": 2.7,
+    "id": "abemas-1",
+    "name": "多井隆晴",
+    "teamId": "abemas",
+    "score": -38.1,
+    "games": 21,
+    "avg": 2.62,
+    "regular_score": -38.1,
+    "regular_games": 21,
+    "regular_avg": 2.619047619047619,
     "semi_score": 0,
     "semi_games": 0,
     "semi_avg": null,
@@ -459,7 +459,7 @@ window.MLEAGUE_PLAYERS = [
     "final_avg": null,
     "avgApproximate": false,
     "rank": 22,
-    "score_delta": 0,
+    "score_delta": 11.8,
     "rank_delta": 2
   },
   {
@@ -480,48 +480,6 @@ window.MLEAGUE_PLAYERS = [
     "final_avg": null,
     "avgApproximate": false,
     "rank": 23,
-    "score_delta": 15.1,
-    "rank_delta": 4
-  },
-  {
-    "id": "abemas-1",
-    "name": "多井隆晴",
-    "teamId": "abemas",
-    "score": -49.9,
-    "games": 20,
-    "avg": 2.65,
-    "regular_score": -49.9,
-    "regular_games": 20,
-    "regular_avg": 2.65,
-    "semi_score": 0,
-    "semi_games": 0,
-    "semi_avg": null,
-    "final_score": 0,
-    "final_games": 0,
-    "final_avg": null,
-    "avgApproximate": false,
-    "rank": 24,
-    "score_delta": -24.4,
-    "rank_delta": -3
-  },
-  {
-    "id": "konami-4",
-    "name": "滝沢和典",
-    "teamId": "konami",
-    "score": -55.8,
-    "games": 19,
-    "avg": 2.53,
-    "regular_score": -55.8,
-    "regular_games": 19,
-    "regular_avg": 2.526315789473684,
-    "semi_score": 0,
-    "semi_games": 0,
-    "semi_avg": null,
-    "final_score": 0,
-    "final_games": 0,
-    "final_avg": null,
-    "avgApproximate": false,
-    "rank": 25,
     "score_delta": 0,
     "rank_delta": 0
   },
@@ -542,9 +500,9 @@ window.MLEAGUE_PLAYERS = [
     "final_games": 0,
     "final_avg": null,
     "avgApproximate": false,
-    "rank": 26,
+    "rank": 24,
     "score_delta": 0,
-    "rank_delta": 0
+    "rank_delta": 2
   },
   {
     "id": "pirates-4",
@@ -563,9 +521,9 @@ window.MLEAGUE_PLAYERS = [
     "final_games": 0,
     "final_avg": null,
     "avgApproximate": false,
-    "rank": 27,
+    "rank": 25,
     "score_delta": 0,
-    "rank_delta": 0
+    "rank_delta": 2
   },
   {
     "id": "jets-2",
@@ -584,9 +542,51 @@ window.MLEAGUE_PLAYERS = [
     "final_games": 0,
     "final_avg": null,
     "avgApproximate": false,
+    "rank": 26,
+    "score_delta": 0,
+    "rank_delta": 2
+  },
+  {
+    "id": "drivens-1",
+    "name": "園田賢",
+    "teamId": "drivens",
+    "score": -100.3,
+    "games": 21,
+    "avg": 2.76,
+    "regular_score": -100.3,
+    "regular_games": 21,
+    "regular_avg": 2.761904761904762,
+    "semi_score": 0,
+    "semi_games": 0,
+    "semi_avg": null,
+    "final_score": 0,
+    "final_games": 0,
+    "final_avg": null,
+    "avgApproximate": false,
+    "rank": 27,
+    "score_delta": -60.8,
+    "rank_delta": -5
+  },
+  {
+    "id": "konami-4",
+    "name": "滝沢和典",
+    "teamId": "konami",
+    "score": -114.3,
+    "games": 20,
+    "avg": 2.6,
+    "regular_score": -114.3,
+    "regular_games": 20,
+    "regular_avg": 2.6,
+    "semi_score": 0,
+    "semi_games": 0,
+    "semi_avg": null,
+    "final_score": 0,
+    "final_games": 0,
+    "final_avg": null,
+    "avgApproximate": false,
     "rank": 28,
-    "score_delta": -60.4,
-    "rank_delta": -8
+    "score_delta": -58.5,
+    "rank_delta": -3
   },
   {
     "id": "furinkazan-4",
@@ -606,8 +606,8 @@ window.MLEAGUE_PLAYERS = [
     "final_avg": null,
     "avgApproximate": false,
     "rank": 29,
-    "score_delta": 68.1,
-    "rank_delta": 4
+    "score_delta": 0,
+    "rank_delta": 0
   },
   {
     "id": "phoenix-3",
@@ -628,7 +628,7 @@ window.MLEAGUE_PLAYERS = [
     "avgApproximate": false,
     "rank": 30,
     "score_delta": 0,
-    "rank_delta": -1
+    "rank_delta": 0
   },
   {
     "id": "pirates-1",
@@ -649,7 +649,7 @@ window.MLEAGUE_PLAYERS = [
     "avgApproximate": false,
     "rank": 31,
     "score_delta": 0,
-    "rank_delta": -1
+    "rank_delta": 0
   },
   {
     "id": "jets-1",
@@ -669,8 +669,8 @@ window.MLEAGUE_PLAYERS = [
     "final_avg": null,
     "avgApproximate": false,
     "rank": 32,
-    "score_delta": 63.5,
-    "rank_delta": 4
+    "score_delta": 0,
+    "rank_delta": 0
   },
   {
     "id": "sakura-3",
@@ -691,7 +691,7 @@ window.MLEAGUE_PLAYERS = [
     "avgApproximate": false,
     "rank": 33,
     "score_delta": 0,
-    "rank_delta": -1
+    "rank_delta": 0
   },
   {
     "id": "abemas-2",
@@ -732,8 +732,8 @@ window.MLEAGUE_PLAYERS = [
     "final_avg": null,
     "avgApproximate": false,
     "rank": 35,
-    "score_delta": 24.5,
-    "rank_delta": 2
+    "score_delta": 0,
+    "rank_delta": 0
   },
   {
     "id": "raiden-3",
@@ -754,7 +754,7 @@ window.MLEAGUE_PLAYERS = [
     "avgApproximate": false,
     "rank": 36,
     "score_delta": 0,
-    "rank_delta": -1
+    "rank_delta": 0
   },
   {
     "id": "beast-2",
@@ -774,8 +774,8 @@ window.MLEAGUE_PLAYERS = [
     "final_avg": null,
     "avgApproximate": false,
     "rank": 37,
-    "score_delta": -59.9,
-    "rank_delta": -6
+    "score_delta": 0,
+    "rank_delta": 0
   },
   {
     "id": "furinkazan-3",
@@ -837,8 +837,8 @@ window.MLEAGUE_PLAYERS = [
     "final_avg": null,
     "avgApproximate": false,
     "rank": 40,
-    "score_delta": -38.1,
+    "score_delta": 0,
     "rank_delta": 0
   }
 ];
-window.MLEAGUE_UPDATED = "2026-12-04";
+window.MLEAGUE_UPDATED = "2026-12-07";
