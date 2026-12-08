@@ -3,7 +3,7 @@
   "id": "2026-27",
   "status": "active",
   "activeStage": "regular",
-  "updatedAt": "2026-12-07T13:06:58.486Z",
+  "updatedAt": "2026-12-08T05:35:22.722Z",
   "resultDate": "2026-12-07",
   "dateKind": "result",
   "roster": [
@@ -357,12 +357,12 @@
         },
         {
           "name": "逢川恵夢",
-          "score": -33.3,
-          "games": 17,
-          "avg": 2.411764705882353,
+          "score": -27.7,
+          "games": 18,
+          "avg": 2.388888888888889,
           "placements": [
             3,
-            5,
+            6,
             8,
             1
           ]
@@ -393,14 +393,14 @@
         },
         {
           "name": "堀慎吾",
-          "score": 184.2,
-          "games": 20,
-          "avg": 2.35,
+          "score": 133.4,
+          "games": 21,
+          "avg": 2.4285714285714284,
           "placements": [
             9,
             2,
             2,
-            7
+            8
           ]
         },
         {
@@ -477,13 +477,13 @@
         },
         {
           "name": "多井隆晴",
-          "score": -38.1,
-          "games": 21,
-          "avg": 2.619047619047619,
+          "score": -58,
+          "games": 22,
+          "avg": 2.6363636363636362,
           "placements": [
             5,
             3,
-            8,
+            9,
             5
           ]
         },
@@ -537,11 +537,11 @@
         },
         {
           "name": "鈴木たろう",
-          "score": 47.3,
-          "games": 17,
-          "avg": 2.5294117647058822,
+          "score": 110,
+          "games": 18,
+          "avg": 2.4444444444444446,
           "placements": [
-            5,
+            6,
             2,
             6,
             4
@@ -573,14 +573,14 @@
         },
         {
           "name": "茅森早香",
-          "score": -6.1,
-          "games": 17,
-          "avg": 2.5294117647058822,
+          "score": -56.2,
+          "games": 18,
+          "avg": 2.611111111111111,
           "placements": [
             4,
             4,
             5,
-            4
+            5
           ]
         },
         {
@@ -621,13 +621,13 @@
         },
         {
           "name": "東城りお",
-          "score": 64.5,
-          "games": 19,
-          "avg": 2.526315789473684,
+          "score": 41,
+          "games": 20,
+          "avg": 2.55,
           "placements": [
             4,
             5,
-            6,
+            7,
             4
           ]
         },
@@ -681,12 +681,12 @@
         },
         {
           "name": "瀬戸熊直樹",
-          "score": 487.1,
-          "games": 19,
-          "avg": 1.894736842105263,
+          "score": 498.7,
+          "games": 20,
+          "avg": 1.9,
           "placements": [
             9,
-            3,
+            4,
             7,
             0
           ]
@@ -741,11 +741,11 @@
         },
         {
           "name": "高宮まり",
-          "score": 25.2,
-          "games": 15,
-          "avg": 2.4,
+          "score": 89.6,
+          "games": 16,
+          "avg": 2.3125,
           "placements": [
-            3,
+            4,
             4,
             7,
             1
@@ -814,16 +814,16 @@
       ],
       "sources": [
         {
-          "name": "Mリーグ公式",
-          "url": "https://m-league.jp/api/mleague/data?kind=stats"
+          "name": "キンマweb",
+          "url": "https://kinmaweb.jp/archives/279394"
         },
         {
-          "name": "Mリーグ公式・試合別結果",
-          "url": "https://m-league.jp/games/"
+          "name": "Mリーグ公式",
+          "url": "https://m-league.jp/api/mleague/data?kind=stats"
         }
       ],
       "resultDate": "2026-12-07",
-      "observedAt": "2026-12-07T13:06:58.486Z",
+      "observedAt": "2026-12-08T05:35:22.722Z",
       "status": "started"
     },
     "semi": null,
@@ -834,12 +834,12 @@
       "id": "raiden-2",
       "name": "瀬戸熊直樹",
       "teamId": "raiden",
-      "score": 487.1,
-      "games": 19,
-      "avg": 1.89,
-      "regular_score": 487.1,
-      "regular_games": 19,
-      "regular_avg": 1.894736842105263,
+      "score": 498.7,
+      "games": 20,
+      "avg": 1.9,
+      "regular_score": 498.7,
+      "regular_games": 20,
+      "regular_avg": 1.9,
       "semi_score": 0,
       "semi_games": 0,
       "semi_avg": null,
@@ -1002,25 +1002,6 @@
       "rank": 9
     },
     {
-      "id": "sakura-2",
-      "name": "堀慎吾",
-      "teamId": "sakura",
-      "score": 184.2,
-      "games": 20,
-      "avg": 2.35,
-      "regular_score": 184.2,
-      "regular_games": 20,
-      "regular_avg": 2.35,
-      "semi_score": 0,
-      "semi_games": 0,
-      "semi_avg": null,
-      "final_score": 0,
-      "final_games": 0,
-      "final_avg": null,
-      "avgApproximate": false,
-      "rank": 10
-    },
-    {
       "id": "pirates-3",
       "name": "仲林圭",
       "teamId": "pirates",
@@ -1037,7 +1018,45 @@
       "final_games": 0,
       "final_avg": null,
       "avgApproximate": false,
+      "rank": 10
+    },
+    {
+      "id": "sakura-2",
+      "name": "堀慎吾",
+      "teamId": "sakura",
+      "score": 133.4,
+      "games": 21,
+      "avg": 2.43,
+      "regular_score": 133.4,
+      "regular_games": 21,
+      "regular_avg": 2.4285714285714284,
+      "semi_score": 0,
+      "semi_games": 0,
+      "semi_avg": null,
+      "final_score": 0,
+      "final_games": 0,
+      "final_avg": null,
+      "avgApproximate": false,
       "rank": 11
+    },
+    {
+      "id": "drivens-2",
+      "name": "鈴木たろう",
+      "teamId": "drivens",
+      "score": 110,
+      "games": 18,
+      "avg": 2.44,
+      "regular_score": 110,
+      "regular_games": 18,
+      "regular_avg": 2.4444444444444446,
+      "semi_score": 0,
+      "semi_games": 0,
+      "semi_avg": null,
+      "final_score": 0,
+      "final_games": 0,
+      "final_avg": null,
+      "avgApproximate": false,
+      "rank": 12
     },
     {
       "id": "beast-1",
@@ -1056,37 +1075,18 @@
       "final_games": 0,
       "final_avg": null,
       "avgApproximate": false,
-      "rank": 12
-    },
-    {
-      "id": "beast-4",
-      "name": "東城りお",
-      "teamId": "beast",
-      "score": 64.5,
-      "games": 19,
-      "avg": 2.53,
-      "regular_score": 64.5,
-      "regular_games": 19,
-      "regular_avg": 2.526315789473684,
-      "semi_score": 0,
-      "semi_games": 0,
-      "semi_avg": null,
-      "final_score": 0,
-      "final_games": 0,
-      "final_avg": null,
-      "avgApproximate": false,
       "rank": 13
     },
     {
-      "id": "drivens-2",
-      "name": "鈴木たろう",
-      "teamId": "drivens",
-      "score": 47.3,
-      "games": 17,
-      "avg": 2.53,
-      "regular_score": 47.3,
-      "regular_games": 17,
-      "regular_avg": 2.5294117647058822,
+      "id": "konami-2",
+      "name": "高宮まり",
+      "teamId": "konami",
+      "score": 89.6,
+      "games": 16,
+      "avg": 2.31,
+      "regular_score": 89.6,
+      "regular_games": 16,
+      "regular_avg": 2.3125,
       "semi_score": 0,
       "semi_games": 0,
       "semi_avg": null,
@@ -1116,6 +1116,25 @@
       "rank": 15
     },
     {
+      "id": "beast-4",
+      "name": "東城りお",
+      "teamId": "beast",
+      "score": 41,
+      "games": 20,
+      "avg": 2.55,
+      "regular_score": 41,
+      "regular_games": 20,
+      "regular_avg": 2.55,
+      "semi_score": 0,
+      "semi_games": 0,
+      "semi_avg": null,
+      "final_score": 0,
+      "final_games": 0,
+      "final_avg": null,
+      "avgApproximate": false,
+      "rank": 16
+    },
+    {
       "id": "konami-1",
       "name": "佐々木寿人",
       "teamId": "konami",
@@ -1132,45 +1151,7 @@
       "final_games": 0,
       "final_avg": null,
       "avgApproximate": false,
-      "rank": 16
-    },
-    {
-      "id": "konami-2",
-      "name": "高宮まり",
-      "teamId": "konami",
-      "score": 25.2,
-      "games": 15,
-      "avg": 2.4,
-      "regular_score": 25.2,
-      "regular_games": 15,
-      "regular_avg": 2.4,
-      "semi_score": 0,
-      "semi_games": 0,
-      "semi_avg": null,
-      "final_score": 0,
-      "final_games": 0,
-      "final_avg": null,
-      "avgApproximate": false,
       "rank": 17
-    },
-    {
-      "id": "phoenix-1",
-      "name": "茅森早香",
-      "teamId": "phoenix",
-      "score": -6.1,
-      "games": 17,
-      "avg": 2.53,
-      "regular_score": -6.1,
-      "regular_games": 17,
-      "regular_avg": 2.5294117647058822,
-      "semi_score": 0,
-      "semi_games": 0,
-      "semi_avg": null,
-      "final_score": 0,
-      "final_games": 0,
-      "final_avg": null,
-      "avgApproximate": false,
-      "rank": 18
     },
     {
       "id": "konami-3",
@@ -1189,18 +1170,18 @@
       "final_games": 0,
       "final_avg": null,
       "avgApproximate": false,
-      "rank": 19
+      "rank": 18
     },
     {
       "id": "jets-3",
       "name": "逢川恵夢",
       "teamId": "jets",
-      "score": -33.3,
-      "games": 17,
-      "avg": 2.41,
-      "regular_score": -33.3,
-      "regular_games": 17,
-      "regular_avg": 2.411764705882353,
+      "score": -27.7,
+      "games": 18,
+      "avg": 2.39,
+      "regular_score": -27.7,
+      "regular_games": 18,
+      "regular_avg": 2.388888888888889,
       "semi_score": 0,
       "semi_games": 0,
       "semi_avg": null,
@@ -1208,7 +1189,7 @@
       "final_games": 0,
       "final_avg": null,
       "avgApproximate": false,
-      "rank": 20
+      "rank": 19
     },
     {
       "id": "abemas-3",
@@ -1227,26 +1208,7 @@
       "final_games": 0,
       "final_avg": null,
       "avgApproximate": false,
-      "rank": 21
-    },
-    {
-      "id": "abemas-1",
-      "name": "多井隆晴",
-      "teamId": "abemas",
-      "score": -38.1,
-      "games": 21,
-      "avg": 2.62,
-      "regular_score": -38.1,
-      "regular_games": 21,
-      "regular_avg": 2.619047619047619,
-      "semi_score": 0,
-      "semi_games": 0,
-      "semi_avg": null,
-      "final_score": 0,
-      "final_games": 0,
-      "final_avg": null,
-      "avgApproximate": false,
-      "rank": 22
+      "rank": 20
     },
     {
       "id": "pirates-2",
@@ -1258,6 +1220,44 @@
       "regular_score": -49.1,
       "regular_games": 20,
       "regular_avg": 2.45,
+      "semi_score": 0,
+      "semi_games": 0,
+      "semi_avg": null,
+      "final_score": 0,
+      "final_games": 0,
+      "final_avg": null,
+      "avgApproximate": false,
+      "rank": 21
+    },
+    {
+      "id": "phoenix-1",
+      "name": "茅森早香",
+      "teamId": "phoenix",
+      "score": -56.2,
+      "games": 18,
+      "avg": 2.61,
+      "regular_score": -56.2,
+      "regular_games": 18,
+      "regular_avg": 2.611111111111111,
+      "semi_score": 0,
+      "semi_games": 0,
+      "semi_avg": null,
+      "final_score": 0,
+      "final_games": 0,
+      "final_avg": null,
+      "avgApproximate": false,
+      "rank": 22
+    },
+    {
+      "id": "abemas-1",
+      "name": "多井隆晴",
+      "teamId": "abemas",
+      "score": -58,
+      "games": 22,
+      "avg": 2.64,
+      "regular_score": -58,
+      "regular_games": 22,
+      "regular_avg": 2.6363636363636362,
       "semi_score": 0,
       "semi_games": 0,
       "semi_avg": null,
@@ -40197,18 +40197,18 @@
     },
     {
       "date": "2026-12-07",
-      "observedAt": "2026-12-07T13:06:58.486Z",
+      "observedAt": "2026-12-08T05:35:22.722Z",
       "players": [
         {
           "id": "raiden-2",
           "name": "瀬戸熊直樹",
           "teamId": "raiden",
-          "score": 487.1,
-          "games": 19,
-          "avg": 1.89,
-          "regular_score": 487.1,
-          "regular_games": 19,
-          "regular_avg": 1.894736842105263,
+          "score": 498.7,
+          "games": 20,
+          "avg": 1.9,
+          "regular_score": 498.7,
+          "regular_games": 20,
+          "regular_avg": 1.9,
           "semi_score": 0,
           "semi_games": 0,
           "semi_avg": null,
@@ -40371,25 +40371,6 @@
           "rank": 9
         },
         {
-          "id": "sakura-2",
-          "name": "堀慎吾",
-          "teamId": "sakura",
-          "score": 184.2,
-          "games": 20,
-          "avg": 2.35,
-          "regular_score": 184.2,
-          "regular_games": 20,
-          "regular_avg": 2.35,
-          "semi_score": 0,
-          "semi_games": 0,
-          "semi_avg": null,
-          "final_score": 0,
-          "final_games": 0,
-          "final_avg": null,
-          "avgApproximate": false,
-          "rank": 10
-        },
-        {
           "id": "pirates-3",
           "name": "仲林圭",
           "teamId": "pirates",
@@ -40406,7 +40387,45 @@
           "final_games": 0,
           "final_avg": null,
           "avgApproximate": false,
+          "rank": 10
+        },
+        {
+          "id": "sakura-2",
+          "name": "堀慎吾",
+          "teamId": "sakura",
+          "score": 133.4,
+          "games": 21,
+          "avg": 2.43,
+          "regular_score": 133.4,
+          "regular_games": 21,
+          "regular_avg": 2.4285714285714284,
+          "semi_score": 0,
+          "semi_games": 0,
+          "semi_avg": null,
+          "final_score": 0,
+          "final_games": 0,
+          "final_avg": null,
+          "avgApproximate": false,
           "rank": 11
+        },
+        {
+          "id": "drivens-2",
+          "name": "鈴木たろう",
+          "teamId": "drivens",
+          "score": 110,
+          "games": 18,
+          "avg": 2.44,
+          "regular_score": 110,
+          "regular_games": 18,
+          "regular_avg": 2.4444444444444446,
+          "semi_score": 0,
+          "semi_games": 0,
+          "semi_avg": null,
+          "final_score": 0,
+          "final_games": 0,
+          "final_avg": null,
+          "avgApproximate": false,
+          "rank": 12
         },
         {
           "id": "beast-1",
@@ -40425,37 +40444,18 @@
           "final_games": 0,
           "final_avg": null,
           "avgApproximate": false,
-          "rank": 12
-        },
-        {
-          "id": "beast-4",
-          "name": "東城りお",
-          "teamId": "beast",
-          "score": 64.5,
-          "games": 19,
-          "avg": 2.53,
-          "regular_score": 64.5,
-          "regular_games": 19,
-          "regular_avg": 2.526315789473684,
-          "semi_score": 0,
-          "semi_games": 0,
-          "semi_avg": null,
-          "final_score": 0,
-          "final_games": 0,
-          "final_avg": null,
-          "avgApproximate": false,
           "rank": 13
         },
         {
-          "id": "drivens-2",
-          "name": "鈴木たろう",
-          "teamId": "drivens",
-          "score": 47.3,
-          "games": 17,
-          "avg": 2.53,
-          "regular_score": 47.3,
-          "regular_games": 17,
-          "regular_avg": 2.5294117647058822,
+          "id": "konami-2",
+          "name": "高宮まり",
+          "teamId": "konami",
+          "score": 89.6,
+          "games": 16,
+          "avg": 2.31,
+          "regular_score": 89.6,
+          "regular_games": 16,
+          "regular_avg": 2.3125,
           "semi_score": 0,
           "semi_games": 0,
           "semi_avg": null,
@@ -40485,6 +40485,25 @@
           "rank": 15
         },
         {
+          "id": "beast-4",
+          "name": "東城りお",
+          "teamId": "beast",
+          "score": 41,
+          "games": 20,
+          "avg": 2.55,
+          "regular_score": 41,
+          "regular_games": 20,
+          "regular_avg": 2.55,
+          "semi_score": 0,
+          "semi_games": 0,
+          "semi_avg": null,
+          "final_score": 0,
+          "final_games": 0,
+          "final_avg": null,
+          "avgApproximate": false,
+          "rank": 16
+        },
+        {
           "id": "konami-1",
           "name": "佐々木寿人",
           "teamId": "konami",
@@ -40501,45 +40520,7 @@
           "final_games": 0,
           "final_avg": null,
           "avgApproximate": false,
-          "rank": 16
-        },
-        {
-          "id": "konami-2",
-          "name": "高宮まり",
-          "teamId": "konami",
-          "score": 25.2,
-          "games": 15,
-          "avg": 2.4,
-          "regular_score": 25.2,
-          "regular_games": 15,
-          "regular_avg": 2.4,
-          "semi_score": 0,
-          "semi_games": 0,
-          "semi_avg": null,
-          "final_score": 0,
-          "final_games": 0,
-          "final_avg": null,
-          "avgApproximate": false,
           "rank": 17
-        },
-        {
-          "id": "phoenix-1",
-          "name": "茅森早香",
-          "teamId": "phoenix",
-          "score": -6.1,
-          "games": 17,
-          "avg": 2.53,
-          "regular_score": -6.1,
-          "regular_games": 17,
-          "regular_avg": 2.5294117647058822,
-          "semi_score": 0,
-          "semi_games": 0,
-          "semi_avg": null,
-          "final_score": 0,
-          "final_games": 0,
-          "final_avg": null,
-          "avgApproximate": false,
-          "rank": 18
         },
         {
           "id": "konami-3",
@@ -40558,18 +40539,18 @@
           "final_games": 0,
           "final_avg": null,
           "avgApproximate": false,
-          "rank": 19
+          "rank": 18
         },
         {
           "id": "jets-3",
           "name": "逢川恵夢",
           "teamId": "jets",
-          "score": -33.3,
-          "games": 17,
-          "avg": 2.41,
-          "regular_score": -33.3,
-          "regular_games": 17,
-          "regular_avg": 2.411764705882353,
+          "score": -27.7,
+          "games": 18,
+          "avg": 2.39,
+          "regular_score": -27.7,
+          "regular_games": 18,
+          "regular_avg": 2.388888888888889,
           "semi_score": 0,
           "semi_games": 0,
           "semi_avg": null,
@@ -40577,7 +40558,7 @@
           "final_games": 0,
           "final_avg": null,
           "avgApproximate": false,
-          "rank": 20
+          "rank": 19
         },
         {
           "id": "abemas-3",
@@ -40596,26 +40577,7 @@
           "final_games": 0,
           "final_avg": null,
           "avgApproximate": false,
-          "rank": 21
-        },
-        {
-          "id": "abemas-1",
-          "name": "多井隆晴",
-          "teamId": "abemas",
-          "score": -38.1,
-          "games": 21,
-          "avg": 2.62,
-          "regular_score": -38.1,
-          "regular_games": 21,
-          "regular_avg": 2.619047619047619,
-          "semi_score": 0,
-          "semi_games": 0,
-          "semi_avg": null,
-          "final_score": 0,
-          "final_games": 0,
-          "final_avg": null,
-          "avgApproximate": false,
-          "rank": 22
+          "rank": 20
         },
         {
           "id": "pirates-2",
@@ -40627,6 +40589,44 @@
           "regular_score": -49.1,
           "regular_games": 20,
           "regular_avg": 2.45,
+          "semi_score": 0,
+          "semi_games": 0,
+          "semi_avg": null,
+          "final_score": 0,
+          "final_games": 0,
+          "final_avg": null,
+          "avgApproximate": false,
+          "rank": 21
+        },
+        {
+          "id": "phoenix-1",
+          "name": "茅森早香",
+          "teamId": "phoenix",
+          "score": -56.2,
+          "games": 18,
+          "avg": 2.61,
+          "regular_score": -56.2,
+          "regular_games": 18,
+          "regular_avg": 2.611111111111111,
+          "semi_score": 0,
+          "semi_games": 0,
+          "semi_avg": null,
+          "final_score": 0,
+          "final_games": 0,
+          "final_avg": null,
+          "avgApproximate": false,
+          "rank": 22
+        },
+        {
+          "id": "abemas-1",
+          "name": "多井隆晴",
+          "teamId": "abemas",
+          "score": -58,
+          "games": 22,
+          "avg": 2.64,
+          "regular_score": -58,
+          "regular_games": 22,
+          "regular_avg": 2.6363636363636362,
           "semi_score": 0,
           "semi_games": 0,
           "semi_avg": null,
@@ -40962,12 +40962,12 @@
       ],
       "stages": {
         "regular": {
-          "ten_pt": 702.6,
-          "ten_bk": 1561.3,
-          "aji_pt": -411.6,
-          "aji_bk": -1781.3,
-          "sat_pt": 255.5,
-          "sat_bk": 220
+          "ten_pt": 651.8,
+          "ten_bk": 1434.8,
+          "aji_pt": -435.1,
+          "aji_bk": -1825.9,
+          "sat_pt": 303.9,
+          "sat_bk": 391.1
         },
         "semi": {
           "ten_pt": 0,
@@ -40986,23 +40986,14 @@
           "sat_bk": 0
         }
       },
-      "ten_pt": 702.6,
-      "ten_bk": 1561.3,
-      "aji_pt": -411.6,
-      "aji_bk": -1781.3,
-      "sat_pt": 255.5,
-      "sat_bk": 220,
-      "dateKind": "result",
-      "recovery": {
-        "source": "https://m-league.jp/games/",
-        "matchIds": [
-          "L001_S025_0049_01A",
-          "L001_S025_0049_01B"
-        ]
-      }
+      "ten_pt": 651.8,
+      "ten_bk": 1434.8,
+      "aji_pt": -435.1,
+      "aji_bk": -1825.9,
+      "sat_pt": 303.9,
+      "sat_bk": 391.1,
+      "dateKind": "result"
     }
   ],
-  "warnings": [
-    "レギュラー: キンマwebの数値が公式累計と整合しないため、公式の試合別結果を積み上げ、全選手のPT・試合数・着順回数が公式累計と一致することを確認して採用しています。"
-  ]
+  "warnings": []
 }
