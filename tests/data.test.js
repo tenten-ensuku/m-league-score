@@ -245,6 +245,39 @@ test('official daily results recover every missed day without changing existing 
   assert.deepEqual(readJSON(path.join(dir, 'data/seasons/2026-27.json')), original);
 });
 
+test('same-day partial import is completed by appending only the missing matches', () => {
+  const rows = [
+    { name: '石井一馬', score: 50, rank: 1 }, { name: '三浦智博', score: 10, rank: 2 },
+    { name: '逢川恵夢', score: -20, rank: 3 }, { name: 'HIRO柴田', score: -40, rank: 4 },
+  ];
+  const previous = structuredClone(original);
+  previous.resultDate = '2026-09-15';
+  previous.history.at(-1).date = '2026-09-15';
+  previous.history.at(-1).recovery = { source: GAMES_URL, matchIds: ['L001_S025_0002_01A'] };
+  const next = structuredClone(previous);
+  next.dateKind = 'result';
+  next.updatedAt = '2026-09-15T14:00:00.000Z';
+  for (const row of rows) {
+    const player = next.stages.regular.players.find(p => p.name === row.name);
+    player.score = Math.round((player.score + row.score) * 10) / 10;
+    player.games++;
+    player.placements[row.rank - 1]++;
+    player.avg = player.placements.reduce((sum, n, i) => sum + n * (i + 1), 0) / player.games;
+  }
+  const games = JSON.stringify({ stale: false, season: { id: config.stages.regular.officialId, phase: 'regular', name: '2026-27' }, games: [
+    { id: 'L001_S025_0002_01A', gameNo: 3, date: '2026-09-15T10:00:00Z', complete: true, players: rows.map(p => ({ name: p.name, point: p.score, rank: p.rank })) },
+    { id: 'L001_S025_0002_01B', gameNo: 4, date: '2026-09-15T12:00:00Z', complete: true, players: rows.map(p => ({ name: p.name, point: p.score, rank: p.rank })) },
+  ] });
+  const history = recoverRegularHistory(previous, next, games);
+  assert.equal(history.length, previous.history.length);
+  assert.deepEqual(history.slice(0, -1), previous.history.slice(0, -1));
+  assert.equal(history.at(-1).date, '2026-09-15');
+  assert.deepEqual(history.at(-1).recovery.matchIds, ['L001_S025_0002_01A', 'L001_S025_0002_01B']);
+  const unverified = structuredClone(previous);
+  delete unverified.history.at(-1).recovery;
+  assert.throws(() => recoverRegularHistory(unverified, next, games), /advancing regular-season result date/);
+});
+
 test('warning recovery does not reset score dates, history or previous-match deltas', async t => {
   const dir = tempRepo(t);
   const file = path.join(dir, 'data/seasons/2026-27.json');
